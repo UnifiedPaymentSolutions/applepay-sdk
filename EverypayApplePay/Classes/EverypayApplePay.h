@@ -15,4 +15,4 @@ FOUNDATION_EXPORT double EverypayApplePayVersionNumber;
 FOUNDATION_EXPORT const unsigned char EverypayApplePayVersionString[];
 
 // Public headers
-#import <EverypayApplePay/EPApplePayManager.h>
+#import "EPApplePayManager.h"

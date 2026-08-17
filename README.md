@@ -29,6 +29,8 @@ A native iOS library that provides easy-to-use Apple Pay functionality for Every
 
 ## Installation
 
+Both CocoaPods and Swift Package Manager are supported.
+
 ### CocoaPods
 
 Add the following line to your `Podfile`:
@@ -42,6 +44,24 @@ Then run:
 ```bash
 pod install
 ```
+
+### Swift Package Manager
+
+In Xcode, go to **File** → **Add Package Dependencies...** and enter the repository URL:
+
+```
+https://github.com/UnifiedPaymentSolutions/applepay-sdk.git
+```
+
+Or add it to your `Package.swift` dependencies:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/UnifiedPaymentSolutions/applepay-sdk.git", from: "0.1.0")
+]
+```
+
+Then add `EverypayApplePay` as a dependency to your target.
 
 ## Apple Pay Setup
 
